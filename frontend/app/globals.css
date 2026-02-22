@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(circle at top, #050509 0, #050509 18%, #020308 40%, #020309 75%);
+}
+
+.glass-panel {
+  background:
+    radial-gradient(circle at top left, rgba(190, 242, 100, 0.2), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(24, 24, 27, 0.9), transparent 70%);
+  backdrop-filter: blur(22px);
+  border-radius: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow:
+    0 18px 60px rgba(0, 0, 0, 0.85),
+    0 0 40px rgba(190, 242, 100, 0.18);
+}
+
+.floating {
+  animation: float 8s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-16px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
